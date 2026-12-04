@@ -794,6 +794,124 @@
       margin: 12px 0 0;
     }
 
+    /* 예식 음악 리스트 */
+    .setlist-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 18px 16px 10px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .setlist-intro {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin: 0 0 8px;
+    }
+
+    .setlist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .setlist-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 4px;
+      border-bottom: 1px dashed var(--border-soft);
+      text-align: left;
+    }
+
+    .setlist-item:last-child {
+      border-bottom: none;
+    }
+
+    .setlist-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-variant-numeric: lining-nums;
+      font-feature-settings: "lnum" 1;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent-pink-deep);
+      min-width: 24px;
+      text-align: center;
+    }
+
+    .setlist-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .setlist-scene {
+      display: inline-block;
+      font-size: 0.68rem;
+      padding: 1px 9px;
+      border-radius: 999px;
+      background: var(--accent-pink-soft);
+      border: 1px solid #F3CFD9;
+      color: var(--accent-pink-deep);
+      margin-bottom: 4px;
+    }
+
+    .setlist-item.is-song .setlist-scene {
+      background: #FBF5EC;
+      border-color: #E8D6BC;
+      color: #9C7A4C;
+    }
+
+    .setlist-title {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-heading);
+      line-height: 1.5;
+      margin: 0;
+      word-break: keep-all;
+    }
+
+    .setlist-artist {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 2px 0 0;
+    }
+
+    .setlist-icon {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--accent-pink-soft);
+      border: 1px solid #F3CFD9;
+      color: var(--accent-pink-deep);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .setlist-icon:hover {
+      background: #E62117;
+      border-color: #E62117;
+      color: #FFFFFF;
+      transform: scale(1.08);
+    }
+
+    .setlist-item.is-song .setlist-icon {
+      background: #FBF5EC;
+      border-color: #E8D6BC;
+      color: #9C7A4C;
+    }
+
+    .setlist-item.is-song .setlist-icon:hover {
+      background: #E62117;
+      border-color: #E62117;
+      color: #FFFFFF;
+    }
+
     /* 혼인서약서 카드 */
     .vows-card {
       background: #FFFFFF;
@@ -1581,6 +1699,7 @@
         <a href="#section-premovie"><i class="fa-solid fa-clapperboard"></i> 식전영상</a>
         <a href="#section-ceremonymovie"><i class="fa-solid fa-film"></i> 식중영상</a>
         <a href="#section-program"><i class="fa-solid fa-book-open"></i> 식순</a>
+        <a href="#section-music"><i class="fa-solid fa-music"></i> 예식 음악</a>
         <a href="#section-vows"><i class="fa-solid fa-feather-pointed"></i> 혼인서약서</a>
         <a href="#section02"><i class="fa-solid fa-camera-retro"></i> 사진</a>
         <a href="#section04"><i class="fa-regular fa-heart"></i> 우리의 발자취</a>
@@ -1807,6 +1926,92 @@
         <p class="book-hint">
           <i class="fa-regular fa-hand-pointer"></i> 책자를 탭하거나 좌우로 스와이프해 책처럼 넘겨보세요
         </p>
+      </div>
+    </section>
+
+    <!-- 예식 음악 & 축가 (Wedding Playlist) -->
+    <section id="section-music" class="content-section reveal">
+      <div class="section-header">
+        <span class="section-en">Wedding Playlist</span>
+        <h2 class="section-title"><i class="fa-solid fa-music"></i> 예식 음악</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="setlist-card">
+        <p class="setlist-intro">결혼식을 함께 채워준 음악들입니다 🎶<br>오른쪽 버튼을 누르면 YouTube에서 감상하실 수 있습니다.</p>
+        <ol class="setlist">
+          <li class="setlist-item">
+            <span class="setlist-num">01</span>
+            <div class="setlist-info">
+              <span class="setlist-scene">화촉점화</span>
+              <p class="setlist-title">Potter Waltz</p>
+              <p class="setlist-artist">Patrick Doyle · 영화 「해리 포터와 불의 잔」 OST</p>
+            </div>
+            <a class="setlist-icon" href="https://www.youtube.com/results?search_query=Patrick+Doyle+Potter+Waltz" target="_blank" rel="noopener noreferrer" aria-label="Potter Waltz YouTube에서 듣기" title="YouTube에서 듣기"><i class="fa-brands fa-youtube"></i></a>
+          </li>
+
+          <li class="setlist-item">
+            <span class="setlist-num">02</span>
+            <div class="setlist-info">
+              <span class="setlist-scene">신랑입장</span>
+              <p class="setlist-title">시작</p>
+              <p class="setlist-artist">가호 · 드라마 「이태원 클라쓰」 OST</p>
+            </div>
+            <a class="setlist-icon" href="https://www.youtube.com/results?search_query=%EA%B0%80%ED%98%B8+%EC%8B%9C%EC%9E%91+%EC%9D%B4%ED%83%9C%EC%9B%90+%ED%81%B4%EB%9D%BC%EC%93%B0+OST" target="_blank" rel="noopener noreferrer" aria-label="시작 YouTube에서 듣기" title="YouTube에서 듣기"><i class="fa-brands fa-youtube"></i></a>
+          </li>
+
+          <li class="setlist-item">
+            <span class="setlist-num">03</span>
+            <div class="setlist-info">
+              <span class="setlist-scene">신부입장</span>
+              <p class="setlist-title">A Dream Is a Wish Your Heart Makes</p>
+              <p class="setlist-artist">아일린 우즈 (Ilene Woods) · 디즈니 「신데렐라」</p>
+            </div>
+            <a class="setlist-icon" href="https://www.youtube.com/results?search_query=Ilene+Woods+A+Dream+Is+a+Wish+Your+Heart+Makes+Cinderella" target="_blank" rel="noopener noreferrer" aria-label="A Dream Is a Wish Your Heart Makes YouTube에서 듣기" title="YouTube에서 듣기"><i class="fa-brands fa-youtube"></i></a>
+          </li>
+
+          <li class="setlist-item">
+            <span class="setlist-num">04</span>
+            <div class="setlist-info">
+              <span class="setlist-scene">혼인서약서 낭독</span>
+              <p class="setlist-title">다시 난, 여기</p>
+              <p class="setlist-artist">백예린 · 드라마 「사랑의 불시착」 OST</p>
+            </div>
+            <a class="setlist-icon" href="https://www.youtube.com/results?search_query=%EB%B0%B1%EC%98%88%EB%A6%B0+%EB%8B%A4%EC%8B%9C+%EB%82%9C+%EC%97%AC%EA%B8%B0+%EC%82%AC%EB%9E%91%EC%9D%98+%EB%B6%88%EC%8B%9C%EC%B0%A9+OST" target="_blank" rel="noopener noreferrer" aria-label="다시 난, 여기 YouTube에서 듣기" title="YouTube에서 듣기"><i class="fa-brands fa-youtube"></i></a>
+          </li>
+
+          <li class="setlist-item is-song">
+            <span class="setlist-num">05</span>
+            <div class="setlist-info">
+              <span class="setlist-scene">축가 ①</span>
+              <p class="setlist-title">나에게 그대만이</p>
+              <p class="setlist-artist">원곡: 유해준 · 드라마 「다함께 차차차」 OST</p>
+              <p class="setlist-artist">Cover: 전영환 · 아마노 메구미 (天野 愛)</p>
+            </div>
+            <a class="setlist-icon" href="https://www.youtube.com/results?search_query=%EC%9C%A0%ED%95%B4%EC%A4%80+%EB%82%98%EC%97%90%EA%B2%8C+%EA%B7%B8%EB%8C%80%EB%A7%8C%EC%9D%B4" target="_blank" rel="noopener noreferrer" aria-label="나에게 그대만이 YouTube에서 듣기" title="YouTube에서 듣기"><i class="fa-brands fa-youtube"></i></a>
+          </li>
+
+          <li class="setlist-item is-song">
+            <span class="setlist-num">06</span>
+            <div class="setlist-info">
+              <span class="setlist-scene">축가 ②</span>
+              <p class="setlist-title">糸 (실)</p>
+              <p class="setlist-artist">원곡: 나카지마 미유키 (中島みゆき) · 드라마 「성자의 행진」 OST</p>
+              <p class="setlist-artist">Cover: 아마노 료 (天野 涼)</p>
+            </div>
+            <a class="setlist-icon" href="https://www.youtube.com/results?search_query=%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D+%E7%B3%B8" target="_blank" rel="noopener noreferrer" aria-label="糸 YouTube에서 듣기" title="YouTube에서 듣기"><i class="fa-brands fa-youtube"></i></a>
+          </li>
+
+          <li class="setlist-item">
+            <span class="setlist-num">07</span>
+            <div class="setlist-info">
+              <span class="setlist-scene">행진</span>
+              <p class="setlist-title">Soda Pop</p>
+              <p class="setlist-artist">Saja Boys · 애니메이션 「케이팝 데몬 헌터스」 OST</p>
+            </div>
+            <a class="setlist-icon" href="https://www.youtube.com/results?search_query=Saja+Boys+Soda+Pop+KPop+Demon+Hunters" target="_blank" rel="noopener noreferrer" aria-label="Soda Pop YouTube에서 듣기" title="YouTube에서 듣기"><i class="fa-brands fa-youtube"></i></a>
+          </li>
+        </ol>
       </div>
     </section>
 
